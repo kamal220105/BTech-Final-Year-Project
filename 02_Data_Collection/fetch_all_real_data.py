@@ -1,5 +1,5 @@
 """
-Milestone 2 Complete Real-Data Downloader (Run in Antigravity / local laptop)
+Milestone 2 (Complete Real-Data Downloader)
 -----------------------------------------------------------------------------
 Fetches 1 full year (8,760 hours, 2025 non-leap year) of 100% REAL hourly data
 from Open-Meteo (free, no API key required) for both Indian offshore sites:
@@ -16,7 +16,6 @@ fabricates missing values.
 
 Usage:
     python fetch_all_real_data.py
-(Uses Python standard library — no pandas installation required.)
 """
 
 import csv
