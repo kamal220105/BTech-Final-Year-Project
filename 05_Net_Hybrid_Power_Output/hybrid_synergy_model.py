@@ -1,13 +1,13 @@
 """
-Milestone 5: Preliminary Hybrid Synergy Overlay & Integration Architecture (Sem 1 Cutoff)
+Milestone 5: Preliminary Hybrid Synergy Overlay & Integration Architecture
 -----------------------------------------------------------------------------------------
 Uses 100% REAL 2025 hourly outputs from Milestones 3 & 4 (no synthetic imputation).
 
-Inputs (in the same folder as this script):
+Inputs:
   - P_wind_hourly_2025.csv
   - P_ocean_hourly_2025.csv
 
-Outputs (direct handoff to Semester 2 / Project II):
+Outputs:
   - combined_raw_generation_2025.csv
   - milestone5_seasonal_hybrid_overlay.png
   - milestone5_integration_schematic.png
