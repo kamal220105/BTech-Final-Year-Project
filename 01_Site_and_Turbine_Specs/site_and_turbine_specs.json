@@ -1,0 +1,137 @@
+{
+  "project_title": "Integration of Wind and Ocean Energy: Case Study of Off-shore Energy Solution for India",
+  "milestone": "Milestone 1 - Site Selection, Ocean Mode, and Turbine Specifications",
+  "target_time_grid": {
+    "duration_hours": 8760,
+    "timestep_minutes": 60,
+    "timezone": "IST (UTC+05:30)"
+  },
+  "sites": {
+    "gujarat": {
+      "site_name": "Gulf of Khambhat - Pipavav Offshore Zone (NIWE Zone B)",
+      "state": "Gujarat",
+      "latitude_deg_N": 20.6917,
+      "longitude_deg_E": 71.5472,
+      "distance_from_shore_km": 23,
+      "typical_water_depth_m": 20,
+      "wind_resource_notes": "Part of Gujarat's ~36 GW NIWE offshore wind potential; NIWE offshore LIDAR reference site off Pipavav.",
+      "ocean_energy_mode": "Tidal Stream (Kinetic Current)",
+      "tidal_characteristics": {
+        "regime": "Macro-tidal, mixed mainly semi-diurnal (dominant M2, S2, K1, O1 constituents)",
+        "max_tidal_range_m": 10.0,
+        "peak_current_velocity_ms": 2.5,
+        "seawater_density_kg_m3": 1025
+      },
+      "hybrid_configuration": {
+        "wind_turbine_id": "NREL_5MW",
+        "num_wind_turbines": 1,
+        "ocean_unit_id": "AR1500_TIDAL",
+        "num_ocean_units": 1,
+        "shared_structure_concept": "Fixed-bottom monopile or jacket foundation co-locating wind tower and submerged tidal rotor"
+      },
+      "sources": [
+        "https://niwe.res.in/static/pdf/depart-side-tabs/Dr.Rajesh_Katyal-Offshore_wind_energy_02Jun2017.pdf",
+        "https://indextb.com/files/2024/6/5a4afc38-f884-4fd9-9de9-94482ae66124_18.%20Development%20of%20Offshore%20Wind%20Farm%20at%20Gujarat.pdf",
+        "https://www.ias.ac.in/public/Volumes/jess/130/00/0112.pdf",
+        "https://repository.library.noaa.gov/view/noaa/57549/noaa_57549_DS1.pdf"
+      ]
+    },
+    "tamil_nadu_primary_otec": {
+      "site_name": "Offshore Tuticorin - Gulf of Mannar Deepwater Corridor",
+      "state": "Tamil Nadu",
+      "latitude_deg_N": 8.75,
+      "longitude_deg_E": 78.55,
+      "distance_from_shore_km": 40,
+      "typical_water_depth_m": 1000,
+      "wind_resource_notes": "Part of Tamil Nadu's ~35 GW NIWE offshore wind potential along southern corridor (Dhanushkodi-Kanyakumari).",
+      "ocean_energy_mode": "Ocean Thermal Energy Conversion (OTEC)",
+      "otec_characteristics": {
+        "surface_water_temp_C": 29.0,
+        "deep_water_temp_C": 7.0,
+        "cold_water_intake_depth_m": 1000,
+        "delta_T_C": 22.0,
+        "parasitic_loss_fraction": 0.40
+      },
+      "hybrid_configuration": {
+        "wind_turbine_id": "NREL_5MW",
+        "num_wind_turbines": 1,
+        "ocean_unit_id": "NIOT_1MW_OTEC",
+        "num_ocean_units": 1,
+        "shared_structure_concept": "Floating offshore platform integrating wind turbine and OTEC power module/cold-water pipe mooring"
+      },
+      "sources": [
+        "https://www.researchgate.net/publication/233662093_The_Indian_1_MW_Demonstration_OTEC_Plant_and_the_Pre-Commissioning_Tests",
+        "https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol81_2015_4_Art21.pdf",
+        "https://indextb.com/files/2024/6/5a4afc38-f884-4fd9-9de9-94482ae66124_18.%20Development%20of%20Offshore%20Wind%20Farm%20at%20Gujarat.pdf"
+      ]
+    },
+    "tamil_nadu_optional_tidal_contrast": {
+      "site_name": "Dhanushkodi / Gulf of Mannar Nearshore Zone (NIWE LIDAR Corridor)",
+      "state": "Tamil Nadu",
+      "latitude_deg_N": 9.1125,
+      "longitude_deg_E": 79.407,
+      "distance_from_shore_km": 6,
+      "typical_water_depth_m": 18.5,
+      "wind_resource_notes": "NIWE 100m met-mast at Dhanushkodi measured 8.65 m/s annual average wind speed at 102m and 536 W/m^2 power density.",
+      "ocean_energy_mode": "Tidal Stream (Micro-tidal Contrast Case)",
+      "tidal_characteristics": {
+        "regime": "Micro-tidal, semi-diurnal",
+        "spring_tidal_range_m": 0.60,
+        "neap_tidal_range_m": 0.16,
+        "seawater_density_kg_m3": 1025
+      },
+      "sources": [
+        "https://niwe.res.in/static/pdf/Offshore_Wind_Resource_Report_Dhanuskodi.pdf",
+        "https://www.researchgate.net/publication/237841496_Waves_in_Gulf_of_Mannar_and_Palk_Bay_around_Dhanushkodi_Tamil_Nadu_India",
+        "https://mnre.gov.in/static/uploads/2025/08/0e6c5851343f34f6c712f592de2436f4.pdf"
+      ]
+    }
+  },
+  "conversion_units": {
+    "NREL_5MW": {
+      "name": "NREL 5-MW Reference Offshore Wind Turbine",
+      "type": "Horizontal-Axis Offshore Wind Turbine (3-blade, upwind, variable-pitch)",
+      "rated_power_MW": 5.0,
+      "rotor_diameter_m": 126.0,
+      "swept_area_m2": 12468.98,
+      "hub_height_m": 90.0,
+      "cut_in_wind_speed_ms": 3.0,
+      "rated_wind_speed_ms": 11.4,
+      "cut_out_wind_speed_ms": 25.0,
+      "air_density_kg_m3": 1.225,
+      "source": "https://docs.nlr.gov/docs/fy09osti/38060.pdf"
+    },
+    "AR1500_TIDAL": {
+      "name": "Atlantis Resources (Proteus) AR1500",
+      "type": "Horizontal-Axis Tidal Stream Turbine (3-blade, pitch-controlled)",
+      "rated_power_MW": 1.5,
+      "rotor_diameter_m": 18.0,
+      "swept_area_m2": 254.47,
+      "cut_in_current_speed_ms": 1.0,
+      "rated_current_speed_ms": 3.0,
+      "power_coefficient_Cp": 0.443,
+      "seawater_density_kg_m3": 1025.0,
+      "sources": [
+        "https://marine.gov.scot/sites/default/files/eia_screening_report_redacted_redacted.pdf",
+        "https://www.asme.org/topics-resources/content/scotland-gets-serious-tidal-energy",
+        "https://www.researchgate.net/publication/308596058_ASSESSMENT_OF_TIDAL_ENERGY_POTENTIAL_ALONG_THE_GULF_OF_KHAMBHAT_GUJARAT_INDIA"
+      ]
+    },
+    "NIOT_1MW_OTEC": {
+      "name": "NIOT 1 MW Floating Closed-Cycle OTEC Plant",
+      "type": "Closed Rankine Cycle OTEC (Ammonia working fluid, 4-stage axial turbine)",
+      "gross_power_MW": 1.0,
+      "net_power_MW": 0.6,
+      "parasitic_loss_fraction": 0.40,
+      "design_warm_water_temp_C": 29.0,
+      "design_cold_water_temp_C": 7.0,
+      "cold_water_pipe_length_m": 1000.0,
+      "cold_water_pipe_id_m": 0.90,
+      "turbine_efficiency_max": 0.89,
+      "sources": [
+        "https://www.researchgate.net/publication/233662093_The_Indian_1_MW_Demonstration_OTEC_Plant_and_the_Pre-Commissioning_Tests",
+        "https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/Vol81_2015_4_Art21.pdf"
+      ]
+    }
+  }
+}
