@@ -1,12 +1,12 @@
 """
 Milestone 3: Wind-Only Time-Series Power Model (8,760 Hours, Real 2025 Data)
 ----------------------------------------------------------------------------
-Inputs (from Milestones 1 & 2):
+Inputs:
   - site_and_turbine_specs.json
   - gujarat_resource_hourly_REAL.csv
   - tamilnadu_resource_hourly_REAL.csv
 
-Outputs (direct inputs to Milestones 5-8):
+Outputs:
   - P_wind_hourly_2025.csv
   - milestone3_wind_analysis.png
 """
