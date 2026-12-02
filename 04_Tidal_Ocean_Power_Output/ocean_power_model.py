@@ -3,12 +3,12 @@ Milestone 4: Ocean Energy Power Model (Tidal Stream for Gujarat + OTEC for Tamil
 --------------------------------------------------------------------------------------
 Uses 100% REAL 2025 hourly datasets from Milestone 2 (no synthetic filling of gaps).
 
-Inputs (in the same folder as this script):
+Inputs:
   - site_and_turbine_specs.json
   - gujarat_resource_hourly_REAL.csv
   - tamilnadu_resource_hourly_REAL.csv
 
-Outputs (direct inputs to Milestones 5-8):
+Outputs:
   - P_ocean_hourly_2025.csv
   - milestone4_ocean_analysis.png
 """
